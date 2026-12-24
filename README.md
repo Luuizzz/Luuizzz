@@ -2,32 +2,17 @@
   <img src="./assets/hero.svg" width="100%" alt="Luuizzz — Offensive Security, Data Science, Native Rust Tooling" />
 </p>
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Luuizzz/ARTEX">
-        <img src="./assets/01-security.svg" width="100%" alt="01 / Security and Infrastructure" />
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Luuizzz/rays-tuner">
-        <img src="./assets/02-audio.svg" width="100%" alt="02 / Native Rust and Audio DSP" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Luuizzz/DataChallenge">
-        <img src="./assets/03-data.svg" width="100%" alt="03 / Data and Statistical Modeling" />
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Luuizzz?tab=repositories">
-        <img src="./assets/04-stack.svg" width="100%" alt="04 / Stack and Environment" />
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/Luuizzz/ARTEX"><img src="./assets/01-security.svg" width="49%" alt="01 / Security and Infrastructure" /></a>
+  &nbsp;
+  <a href="https://github.com/Luuizzz/rays-tuner"><img src="./assets/02-audio.svg" width="49%" alt="02 / Native Rust and Audio DSP" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Luuizzz/DataChallenge"><img src="./assets/03-data.svg" width="49%" alt="03 / Data and Statistical Modeling" /></a>
+  &nbsp;
+  <a href="https://github.com/Luuizzz?tab=repositories"><img src="./assets/04-stack.svg" width="49%" alt="04 / Stack and Environment" /></a>
+</p>
 
 <p align="center">
   <a href="https://github.com/Luuizzz">
