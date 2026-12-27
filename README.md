@@ -3,15 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Luuizzz/solera"><img src="./assets/01-security.svg" width="49%" alt="01 / Security and Supply Chain — Solera" /></a>
-  &nbsp;
-  <a href="https://github.com/Luuizzz/rays-tuner"><img src="./assets/02-audio.svg" width="49%" alt="02 / Native Rust and Audio DSP — Rays Tuner" /></a>
+  <a href="https://github.com/Luuizzz/solera"><img src="./assets/01-security.svg" width="50%" alt="01 / Security and Supply Chain — Solera" /></a><a href="https://github.com/Luuizzz/rays-tuner"><img src="./assets/02-audio.svg" width="50%" alt="02 / Native Rust and Audio DSP — Rays Tuner" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Luuizzz/DataChallenge"><img src="./assets/03-data.svg" width="49%" alt="03 / Data and Statistical Modeling" /></a>
-  &nbsp;
-  <a href="https://github.com/Luuizzz?tab=repositories"><img src="./assets/04-stack.svg" width="49%" alt="04 / Stack and Environment" /></a>
+  <a href="https://github.com/Luuizzz/DataChallenge"><img src="./assets/03-data.svg" width="50%" alt="03 / Data and Statistical Modeling" /></a><a href="https://github.com/Luuizzz?tab=repositories"><img src="./assets/04-stack.svg" width="50%" alt="04 / Stack and Environment" /></a>
 </p>
 
 <p align="center">
