@@ -10,7 +10,6 @@
   <line x1="20" y1="158" x2="216" y2="158" stroke="#21262d" stroke-width="1"/>
   <text x="20" y="178" fill="#7d8590" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.0">PYTHON // R // APPLIED ML</text>
 
-  <!-- Minimal regression plot -->
   <line x1="240" y1="56" x2="240" y2="156" stroke="#30363d" stroke-width="1"/>
   <line x1="240" y1="156" x2="410" y2="156" stroke="#30363d" stroke-width="1"/>
   <line x1="240" y1="106.0" x2="410" y2="106.0" stroke="#21262d" stroke-width="0.8"/>

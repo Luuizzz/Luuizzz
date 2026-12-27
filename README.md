@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Luuizzz/ARTEX"><img src="./assets/01-security.svg" width="49%" alt="01 / Security and Infrastructure" /></a>
+  <a href="https://github.com/Luuizzz/solera"><img src="./assets/01-security.svg" width="49%" alt="01 / Security and Supply Chain — Solera" /></a>
   &nbsp;
-  <a href="https://github.com/Luuizzz/rays-tuner"><img src="./assets/02-audio.svg" width="49%" alt="02 / Native Rust and Audio DSP" /></a>
+  <a href="https://github.com/Luuizzz/rays-tuner"><img src="./assets/02-audio.svg" width="49%" alt="02 / Native Rust and Audio DSP — Rays Tuner" /></a>
 </p>
 
 <p align="center">
@@ -22,7 +22,9 @@
 
 <p align="center">
   <sub>
+    <a href="https://github.com/Luuizzz/solera">solera</a> ·
     <a href="https://github.com/Luuizzz/rays-tuner">rays-tuner</a> ·
+    <a href="https://github.com/Luuizzz/rustyfiles">rustyfiles</a> ·
     <a href="https://github.com/Luuizzz/ytm-rustMax">ytm-rustMax</a> ·
     <a href="https://github.com/Luuizzz/ARTEX">ARTEX</a> ·
     <a href="https://github.com/Luuizzz/DataChallenge">DataChallenge</a> ·
